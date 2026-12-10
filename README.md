@@ -132,6 +132,7 @@ Tools, frameworks and libraries that translate natural language instructions int
 - [Onpiste](https://onpiste.work) - Chrome extension that uses AI to control and read webpages, including auto summaries, web automation, scraping, and MCP support.
 - [Komos](https://www.komos.ai/) - AI browser workflow automation platform that turns recorded web tasks into reusable runs with API triggers, schedules, credentials, logs, and human review.
 - [agent-qa](https://github.com/vostride/agent-qa) - Self-improving QA harness for natural-language web test runs with execution memory and self-healing actions. ![GitHub Repo stars](https://img.shields.io/github/stars/vostride/agent-qa?style=social)
+- [Mearl](https://github.com/mearlhq/mearl) - Open-source CLI, Skill, and MCP toolkit for AI agents to automate and debug signed-in Chrome with compact snapshots, live Fetch mocks, cookie-backed HTTP replay, and optional desktop and mobile providers. ![GitHub Repo stars](https://img.shields.io/github/stars/mearlhq/mearl?style=social)
 
 ### Dev Tools
 
