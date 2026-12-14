@@ -226,6 +226,7 @@ Resources for learning how to build, deploy, or utilize AI web agents.
 - [Install & Run Browser-Use Locally](https://aleksandarhaber.com/install-and-run-browser-use-ai-agents-locally-using-ollama/) - Instructions on installing the open-source Browser-Use agent with a local LLM.
 - [Build a Browser Agent with DeepSeek](https://dev.to/nodeshiftcloud/build-a-browser-use-agent-with-deepseek-a-step-by-step-guide-2n59) - Walks through deploying a Browser-Use web UI agent powered by the DeepSeek model on a cloud VM.
 - [Hosted browsers for AI agents](https://www.browserusedirectory.com/compare/hosted-browsers-for-ai-agents) - Side-by-side notes on hosted browser services for agents, covering licenses, self-hosting and free-plan limits, sourced from vendor docs.
+
 ## Archive
 
 Historical or inactive projects are tracked in [ARCHIVE.md](ARCHIVE.md).
