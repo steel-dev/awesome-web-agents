@@ -162,6 +162,8 @@ Tools, frameworks and libraries that translate natural language instructions int
 - [FSB (Full Self Browsing)](https://github.com/fullselfbrowsing/FSB) - Open-source Chrome extension and MCP server that lets MCP clients such as Claude Code, Codex, and Cursor drive the user's signed-in Chromium browser by reading the live DOM instead of screenshots. ![GitHub Repo stars](https://img.shields.io/github/stars/fullselfbrowsing/FSB?style=social)
 - [Browser Use Cloud](https://docs.browser-use.com/cloud/quickstart) - Hosted stealth Chromium browsers for AI agents with residential proxies, CAPTCHA solving, persistent profiles and live view, driven over CDP by Playwright, Puppeteer, Stagehand or the Browser-Use agent.
 
+- [TabRetake](https://github.com/gnawbit/tabretake) - Agent skill and local CLI that records web app flows with Playwright into editable JSON steps and replays them deterministically to render README GIFs and 9:16 demo videos. ![GitHub Repo stars](https://img.shields.io/github/stars/gnawbit/tabretake?style=social)
+
 ## AI Web Scrapers/Crawlers
 
 Web crawlers & scrapers that leverage AI to navigate websites and extract content.
