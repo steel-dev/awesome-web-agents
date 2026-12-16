@@ -136,6 +136,7 @@ Tools, frameworks and libraries that translate natural language instructions int
 ### Dev Tools
 
 - [Steel.dev](https://steel.dev) - Open-source headless browser API built specifically for AI agents and apps. ![GitHub Repo stars](https://img.shields.io/github/stars/steel-dev/steel-browser?style=social)
+- [Diting](https://github.com/yinnho/diting) - Single-binary Rust + V8 information engine for AI agents (zero Chromium) with HTTP Markdown extraction, CDP/Playwright compatibility, native WebMCP, and 0-token local flow replay. ![GitHub Repo stars](https://img.shields.io/github/stars/yinnho/diting?style=social)
 - [Atlas](https://github.com/steel-dev/atlas) - Open-source deep research harness for building cited web research agents with ledger-based coverage audits, pluggable search providers, and Steel-backed browser fetches. ![GitHub Repo stars](https://img.shields.io/github/stars/steel-dev/atlas?style=social)
 - [Omniparser](https://microsoft.github.io/OmniParser/) - Tool for parsing GUIs for vision based agents. ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/OmniParser?style=social)
 - [LaVague](https://www.lavague.ai/) - Framework for natural language web automation. ![GitHub Repo stars](https://img.shields.io/github/stars/lavague-ai/LaVague?style=social)
