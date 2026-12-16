@@ -177,6 +177,7 @@ Web crawlers & scrapers that leverage AI to navigate websites and extract conten
 - [DataLens](https://datalens.uk) - AI web data agent that plans browser scraping tasks, extracts structured web data, and exposes MCP tools for dataset workflows.
 - [Context.dev](https://www.context.dev/) - Web APIs and MCP tools for search, scraping, crawling, schema-based extraction, document parsing, monitoring, and batch jobs.
 - [ScrapingBee](https://www.scrapingbee.com/) - Web scraping API with JavaScript rendering, proxy rotation and plain-English AI extraction, plus a CLI, Agent Skills and a remote MCP server for AI agents.
+- [ScrapingRabbit](https://scrapingrabbit.com/integrations/mcp) - Web data API with 144 ready-made JSON endpoints for Google, Amazon, Walmart, YouTube, TikTok, Instagram and X, plus an MCP server and LangChain, CrewAI and LlamaIndex tools for agents.
 
 ## Web Search & Query Tools
 
