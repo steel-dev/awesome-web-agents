@@ -192,6 +192,7 @@ Utilities that help agents search the web or query web data via natural language
 - [Zoom Search](https://github.com/goofrey/zoom-search) - Open-source web search and evidence tool for AI agents with query rewriting, source-domain zoom-in, structured sourced outputs, and MCP and LangGraph integrations. ![GitHub Repo stars](https://img.shields.io/github/stars/goofrey/zoom-search?style=social)
 - [SocialCrawl](https://www.socialcrawl.dev) - Unified social and commerce data API covering 50+ platforms as one GET and one JSON schema.
 - [Keenable](https://keenable.ai) - Web search API and hosted MCP server with its own index, returning ranked results and page content as markdown for AI agents. ![GitHub Repo stars](https://img.shields.io/github/stars/keenableai/keenable-mcp?style=social)
+- [HTTP Request Runner](https://apify.com/getascraper/http-request-runner) - Hosted Apify Actor that sends one or many API calls and returns one row per response with the status, parsed JSON and a plain failure reason, so an agent can call it as a tool through the Apify MCP server.
 
 ## Benchmarks & Research
 
