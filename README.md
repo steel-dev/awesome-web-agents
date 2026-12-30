@@ -108,6 +108,7 @@ AI agents that autonomously navigate and interact with the web through a user-fr
 - [Highlight](https://highlightai.com/) - Desktop activity layer that helps models understand your workflow and complete tasks faster.
 - [OpenInterpreter](https://github.com/openinterpreter/open-interpreter) - An open-source CLI based agent that can write & execute code as well as control your browser. ![GitHub Repo stars](https://img.shields.io/github/stars/openinterpreter/open-interpreter?style=social)
 - [UI-TARS](https://github.com/bytedance/UI-TARS?tab=readme-ov-file) - A GUI agent model designed to interact seamlessly with GUIs using human-like perception, reasoning, and action capabilities. ![GitHub Repo stars](https://img.shields.io/github/stars/bytedance/UI-TARS?style=social)
+- [TickCUA](https://sunggukcha.github.io/tickcua/) - A small visual agent that watches a browser job list and opens the matching report after rows move.
 
 ## AI Web Automation Tools
 
