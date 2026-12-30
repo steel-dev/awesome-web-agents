@@ -161,6 +161,7 @@ Tools, frameworks and libraries that translate natural language instructions int
 - [Clawbrowser](https://clawbrowser.ai) - Open-source managed Chromium runtime for AI agents that keeps per-profile fingerprints, proxy routing, cookies, and storage isolated and exposes each profile over a standard CDP endpoint for Playwright, Puppeteer, or other CDP clients. ![GitHub Repo stars](https://img.shields.io/github/stars/clawbrowser/clawbrowser?style=social)
 - [FSB (Full Self Browsing)](https://github.com/fullselfbrowsing/FSB) - Open-source Chrome extension and MCP server that lets MCP clients such as Claude Code, Codex, and Cursor drive the user's signed-in Chromium browser by reading the live DOM instead of screenshots. ![GitHub Repo stars](https://img.shields.io/github/stars/fullselfbrowsing/FSB?style=social)
 - [Browser Use Cloud](https://docs.browser-use.com/cloud/quickstart) - Hosted stealth Chromium browsers for AI agents with residential proxies, CAPTCHA solving, persistent profiles and live view, driven over CDP by Playwright, Puppeteer, Stagehand or the Browser-Use agent.
+- [ChronoVM](https://chronovm.com) - Bare-metal Linux 6.12 KVM microVMs and full-desktop Chromium sandboxes for computer-use and web agent swarms, featuring ~2 ms live Merkle CoW state forking, 64×64 tile-hashed visual replay (97% VLM token savings), $0/hr HITL freeze, and hosted MCP + Python/TypeScript SDKs ([GitHub](https://github.com/apenugon/chronovm)).
 
 ## AI Web Scrapers/Crawlers
 
