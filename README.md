@@ -192,6 +192,7 @@ Utilities that help agents search the web or query web data via natural language
 - [Zoom Search](https://github.com/goofrey/zoom-search) - Open-source web search and evidence tool for AI agents with query rewriting, source-domain zoom-in, structured sourced outputs, and MCP and LangGraph integrations. ![GitHub Repo stars](https://img.shields.io/github/stars/goofrey/zoom-search?style=social)
 - [SocialCrawl](https://www.socialcrawl.dev) - Unified social and commerce data API covering 50+ platforms as one GET and one JSON schema.
 - [Keenable](https://keenable.ai) - Web search API and hosted MCP server with its own index, returning ranked results and page content as markdown for AI agents. ![GitHub Repo stars](https://img.shields.io/github/stars/keenableai/keenable-mcp?style=social)
+- [Sumlator](https://sumlator.com/developers) - Web infrastructure search engine, public JSON API, and zero-auth Streamable HTTP MCP server with 20 read-only tools letting web agents query raw HTML, HTTP headers, tech stacks, `/llms.txt` discovery, DNS/TLS posture, and 126.1M-domain Common Crawl backlinks across 6.6M+ crawled websites. ![GitHub Repo stars](https://img.shields.io/github/stars/tqpqpqp/sumlator-mcp?style=social)
 
 ## Benchmarks & Research
 
