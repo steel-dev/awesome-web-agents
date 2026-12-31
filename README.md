@@ -69,6 +69,7 @@ Steel is an [open-source](https://github.com/steel-dev/steel-browser) browser AP
 - [Opera Agentic Feature](https://techcrunch.com/2025/03/03/opera-announces-a-new-agentic-feature-for-its-browser/) - Opera announces a new agentic feature for its browser, showcasing innovative web agent integration.
 
 -->
+- [Neo Cortex](https://neocortexai.in) - Privacy-first browser extensions for AI chat archiving, SERP analysis, and web automation workflows.
 
 ## Autonomous Web Agents
 
